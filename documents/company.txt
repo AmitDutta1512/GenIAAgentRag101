@@ -1,0 +1,5 @@
+Company ABC was founded in 2010.
+The CEO is John Smith.
+The company focuses on AI and cloud solutions.
+Revenue is 10 million dollars.
+
